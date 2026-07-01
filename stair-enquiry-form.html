@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stair Enquiry Form | Trijoin</title>
+    <meta name="description" content="Send a short staircase renovation enquiry to Trijoin with your contact details, staircase options, area and photos.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.trijoin.com/stair-enquiry-form.html">
+    <meta property="og:title" content="Stair Enquiry Form | Trijoin">
+    <meta property="og:description" content="A short initial enquiry form for oak and glass staircase renovation, balustrades, newel posts and staircase refurbishment.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.trijoin.com/stair-enquiry-form.html">
+    <meta property="og:image" content="https://www.trijoin.com/assets/oak-glass-staircase-hero.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Trijoin home">
+        <span>
+          <strong>Trijoin</strong>
+          <small>Staircase Refurbishment Specialists</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html#staircases">Staircases</a>
+        <a href="staircase-renovation-wirral.html">Renovation</a>
+        <a href="stair-enquiry-form.html">Enquiry form</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <a class="header-phone" href="tel:+447921188800">07921 188 800</a>
+    </header>
+
+    <main>
+      <section class="form-page">
+        <div class="form-intro">
+          <p class="section-kicker">Initial staircase enquiry</p>
+          <h1>Stair Enquiry Form</h1>
+          <p>Share the basics and a few photos. Trijoin can then advise on the best next step for your staircase.</p>
+        </div>
+
+        <form class="stair-form" id="stair-enquiry-form">
+          <fieldset>
+            <legend>Customer details</legend>
+            <div class="form-grid">
+              <label>
+                <span>Name</span>
+                <input type="text" name="Name" autocomplete="name" required>
+              </label>
+              <label>
+                <span>Phone number</span>
+                <input type="tel" name="Phone number" autocomplete="tel" required>
+              </label>
+              <label>
+                <span>Email address</span>
+                <input type="email" name="Email address" autocomplete="email">
+              </label>
+              <label>
+                <span>Postcode</span>
+                <input type="text" name="Postcode" autocomplete="postal-code" required>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Stair options</legend>
+            <div class="option-group">
+              <p>Timber</p>
+              <label><input type="radio" name="Timber" value="Oak"> Oak</label>
+              <label><input type="radio" name="Timber" value="Pine"> Pine</label>
+              <label><input type="radio" name="Timber" value="Not sure" checked> Not sure</label>
+            </div>
+
+            <div class="option-group">
+              <p>Newel posts</p>
+              <label><input type="radio" name="Newel posts" value="Clad"> Clad</label>
+              <label><input type="radio" name="Newel posts" value="Replaced"> Replaced</label>
+              <label><input type="radio" name="Newel posts" value="Not sure" checked> Not sure</label>
+            </div>
+
+            <div class="option-group">
+              <p>Newel caps</p>
+              <label><input type="radio" name="Newel caps" value="Yes"> Yes</label>
+              <label><input type="radio" name="Newel caps" value="No"> No</label>
+              <label><input type="radio" name="Newel caps" value="Not sure" checked> Not sure</label>
+            </div>
+
+            <div class="option-group">
+              <p>Balustrade type</p>
+              <label><input type="radio" name="Balustrade type" value="Glass"> Glass</label>
+              <label><input type="radio" name="Balustrade type" value="Spindles"> Spindles</label>
+              <label><input type="radio" name="Balustrade type" value="Steel"> Steel</label>
+              <label><input type="radio" name="Balustrade type" value="Not sure" checked> Not sure</label>
+            </div>
+
+            <div class="conditional-field" id="glass-fixing" hidden>
+              <div class="option-group">
+                <p>Glass fixing</p>
+                <label><input type="radio" name="Glass fixing" value="Clamped"> Clamped</label>
+                <label><input type="radio" name="Glass fixing" value="Embedded"> Embedded</label>
+                <label><input type="radio" name="Glass fixing" value="Not sure" checked> Not sure</label>
+              </div>
+            </div>
+
+            <div class="conditional-field" id="spindle-style" hidden>
+              <div class="option-group">
+                <p>Spindle style</p>
+                <label><input type="radio" name="Spindle style" value="Square"> Square</label>
+                <label><input type="radio" name="Spindle style" value="Chamfered"> Chamfered</label>
+                <label><input type="radio" name="Spindle style" value="Turned"> Turned</label>
+                <label><input type="radio" name="Spindle style" value="Not sure" checked> Not sure</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Area</legend>
+            <div class="option-group compact-options">
+              <label><input type="radio" name="Area" value="Staircase"> Staircase</label>
+              <label><input type="radio" name="Area" value="Landing"> Landing</label>
+              <label><input type="radio" name="Area" value="Both" checked> Both</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Uploads</legend>
+            <label class="file-field">
+              <span>Staircase photos</span>
+              <input type="file" name="Staircase photos" accept="image/*" multiple>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Additional comments / notes</legend>
+            <label>
+              <span>Notes</span>
+              <textarea name="Additional comments / notes" rows="5"></textarea>
+            </label>
+          </fieldset>
+
+          <div class="form-actions">
+            <button class="button primary" type="submit">Send enquiry</button>
+            <a class="button form-whatsapp" href="https://wa.me/447921188800">WhatsApp photos</a>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Trijoin / Trident Joinery Services Ltd</strong>
+        <p>28 Knowsley Road, Wallasey, CH45 4PX</p>
+      </div>
+      <p>Staircase renovation, oak staircases, glass balustrades and stair refurbishment across Wirral, Liverpool, Merseyside, Chester and North Wales.</p>
+    </footer>
+
+    <script>
+      const form = document.getElementById("stair-enquiry-form");
+      const glassFixing = document.getElementById("glass-fixing");
+      const spindleStyle = document.getElementById("spindle-style");
+      const balustradeInputs = form.querySelectorAll('input[name="Balustrade type"]');
+
+      function updateConditionalFields() {
+        const selected = form.querySelector('input[name="Balustrade type"]:checked')?.value;
+        glassFixing.hidden = selected !== "Glass";
+        spindleStyle.hidden = selected !== "Spindles";
+      }
+
+      balustradeInputs.forEach((input) => {
+        input.addEventListener("change", updateConditionalFields);
+      });
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const data = new FormData(form);
+        const lines = [];
+
+        for (const [key, value] of data.entries()) {
+          if (value instanceof File) continue;
+          if (value) lines.push(`${key}: ${value}`);
+        }
+
+        const photos = form.querySelector('input[type="file"]').files.length;
+        if (photos) lines.push(`Photos selected: ${photos}`);
+
+        const subject = encodeURIComponent("Stair enquiry from website");
+        const body = encodeURIComponent(lines.join("\n"));
+        window.location.href = `mailto:lienreklaw@mac.com?subject=${subject}&body=${body}`;
+      });
+
+      updateConditionalFields();
+    </script>
+  </body>
+</html>
