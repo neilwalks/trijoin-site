@@ -79,6 +79,7 @@ img {
 
 .nav {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: clamp(12px, 2vw, 30px);
   font-size: 0.94rem;
@@ -816,3 +817,11 @@ figcaption {
     margin-bottom: 30px;
   }
 }
+
+.reviews-section { background: var(--white); }
+.review-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.review-card { padding: 26px; border: 1px solid var(--line); background: var(--paper); }
+.review-score { margin: 0 0 14px; color: var(--oak-deep); font-size: 1.4rem; font-weight: 900; }
+.review-meta { margin-top: 18px; font-size: 0.9rem; font-weight: 800; color: var(--ink); }
+@media (max-width: 980px) { .review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .review-grid { grid-template-columns: 1fr; } }
